@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.giveapps.minhasdespesas",
+      "sha256_cert_fingerprints": [
+        "A7:C1:40:55:A3:D4:28:48:CB:57:52:B7:34:13:00:11:DA:78:33:05:6D:35:02:BE:76:ED:49:79:80:E2:5A:91"
+      ]
+    }
+  }
+]
